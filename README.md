@@ -22,3 +22,4 @@ Esta web es para poder publicar los ultrawide fix que pueda ir creando por si a 
 <img width="350" height="146" alt="Summum_Aeterna_3440x1440_Alberto47" src="https://github.com/user-attachments/assets/b1ca4b88-11fc-4df3-8796-feedd9292440" />
 
 [Summum Aeterna](https://github.com/Alberto121973/UltrawideFix/releases/tag/SummumAeterna)
+***
